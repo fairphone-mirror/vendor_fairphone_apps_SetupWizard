@@ -19,6 +19,11 @@
           package="com.fairphone.setupwizard"
           android:sharedUserId="android.uid.system">
 
+    <uses-sdk
+        android:minSdkVersion="25"
+        android:targetSdkVersion="25"
+        android:maxSdkVersion="25" />
+
     <uses-permission android:name="android.permission.CHANGE_CONFIGURATION" />
     <uses-permission android:name="android.permission.STATUS_BAR" />
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
