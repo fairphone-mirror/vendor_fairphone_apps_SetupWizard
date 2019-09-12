@@ -44,7 +44,7 @@ import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.ProgressBar;
 
-import com.android.setupwizardlib.util.SystemBarHelper;
+import com.google.android.setupcompat.util.SystemBarHelper;
 import com.fairphone.setupwizard.R;
 import com.fairphone.setupwizard.SetupWizardApp;
 import com.fairphone.setupwizard.setup.SetupWizard;
