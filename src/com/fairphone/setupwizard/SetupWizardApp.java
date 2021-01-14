@@ -34,7 +34,7 @@ public class SetupWizardApp extends Application {
 
     public static final String ACTION_FINISHED = "com.fairphone.fairphone.SETUP_FINISHED";
 
-    public static final String ACTION_SETUP_WIFI = "com.android.net.wifi.SETUP_WIFI_NETWORK";
+    public static final String ACTION_SETUP_WIFI = "android.net.wifi.PICK_WIFI_NETWORK";
 
     public static final String ACTION_SETUP_FINGERPRINT = "android.settings.FINGERPRINT_SETUP";
     public static final String ACTION_SETUP_LOCKSCREEN = "com.android.settings.SETUP_LOCK_SCREEN";
@@ -52,6 +52,8 @@ public class SetupWizardApp extends Application {
     public static final String EXTRA_FRAGMENT = "fragment";
     public static final String EXTRA_ACTION_ID = "actionId";
     public static final String EXTRA_SUPRESS_D2D_SETUP = "suppress_device_to_device_setup";
+    public static final String EXTRA_PREFS_SHOW_BUTTON_BAR = "extra_prefs_show_button_bar";
+    public static final String EXTRA_PREFS_SET_BACK_TEXT = "extra_prefs_set_back_text";
 
     public static final String KEY_DETECT_CAPTIVE_PORTAL = "captive_portal_detection_enabled";
 

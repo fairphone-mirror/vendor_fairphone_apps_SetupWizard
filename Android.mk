@@ -10,11 +10,19 @@ LOCAL_CERTIFICATE := platform
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_OVERRIDES_PACKAGES := Provision
 
+LOCAL_PRIVATE_PLATFORM_APIS := true
+
 LOCAL_PROGUARD_FLAG_FILES := proguard.flags
 
-LOCAL_STATIC_JAVA_LIBRARIES := \
+LOCAL_STATIC_ANDROID_LIBRARIES := \
     android-support-v4 \
+    android-support-v7-appcompat \
+    android-support-v7-preference \
+    android-support-v7-recyclerview \
     android-support-v13 \
+    android-support-v14-preference
+
+LOCAL_STATIC_JAVA_LIBRARIES := \
     libphonenumber
 
 LOCAL_JAVA_LIBRARIES := \
@@ -22,7 +30,10 @@ LOCAL_JAVA_LIBRARIES := \
 
 LOCAL_RESOURCE_DIR := $(LOCAL_PATH)/res
 
-include frameworks/opt/setupwizard/library/common.mk
+LOCAL_USE_AAPT2 := true
+
+include frameworks/opt/setupwizard/navigationbar/common.mk
+include frameworks/opt/setupwizard/library/common-gingerbread.mk
 
 include $(BUILD_PACKAGE)
 
