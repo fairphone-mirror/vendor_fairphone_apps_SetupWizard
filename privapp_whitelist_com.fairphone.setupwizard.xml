@@ -17,6 +17,7 @@
 -->
 <permissions>
     <privapp-permissions package="com.fairphone.setupwizard">
+        <permission name="android.permission.CHANGE_CONFIGURATION"/>
         <permission name="android.permission.GET_ACCOUNTS_PRIVILEGED"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
         <permission name="android.permission.MANAGE_USERS"/>
